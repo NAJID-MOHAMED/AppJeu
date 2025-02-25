@@ -1,0 +1,8 @@
+com\model\Game.class
+com\app\LogOutServlet.class
+com\model\User.class
+com\app\GameServlet.class
+com\app\LoginServlet.class
+com\app\ScoreServlet.class
+com\app\AuthFilter.class
+com\app\RegisterServlet.class
